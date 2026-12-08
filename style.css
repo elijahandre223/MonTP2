@@ -1,0 +1,318 @@
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background-color: #f5eeee;
+    color: #292020;
+}
+
+
+
+
+header {
+    background-color: #c1121f;
+    color: white;
+    text-align: center;
+    padding: 55px 20px;
+    position: relative;
+}
+
+header h1 {
+    font-size: 55px;
+    margin: 0;
+}
+
+header p {
+    font-size: 18px;
+}
+
+header a {
+    position: absolute;
+    top: 20px;
+    right: 25px;
+    color: white;
+    text-decoration: none;
+    background-color: #390000;
+    padding: 10px 15px;
+    border-radius: 20px;
+}
+
+header a:hover {
+    background-color: #e63946;
+}
+
+
+
+
+nav {
+    background-color: #390000;
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+    padding: 18px;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #ff7777;
+    transform: scale(1.15);  
+}
+
+
+
+
+main {
+    width: 85%;
+    margin: auto;
+}
+
+section {
+    background-color: white;
+    margin: 35px 0;
+    padding: 35px;
+    border-radius: 20px;
+    box-shadow: 0 5px 15px rgba(100, 0, 0, 0.12);
+    scroll-margin-top: 85px;
+}
+
+section h2 {
+    color: #a00016;
+    font-size: 30px;
+    text-align: center;
+}
+
+section h2::after {
+    content: "";
+    display: block;
+    width: 80px;
+    height: 4px;
+    background-color: #e63946;
+    margin: 10px auto;
+    border-radius: 10px;
+}
+
+section h3 {
+    color: #c1121f;
+}
+
+
+
+
+section img {
+    max-width: 100%;
+    border-radius: 15px;
+    display: block;
+    margin: 20px auto;
+    transition: transform 0.4s;
+}
+
+section img:hover {
+    transform: scale(1.05);
+}
+
+
+
+
+#accueil img {
+    width: 350px;
+    object-fit: cover;
+}
+
+
+
+
+#biographie img {
+    width: 450px;
+    object-fit: cover;
+}
+
+
+
+
+.albums {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.albums article {
+    background-color: #faeaea;
+    text-align: center;
+    padding: 15px;
+    border-radius: 15px;
+    transition: 0.3s;
+}
+
+.albums article:hover {
+    background-color: #f5d0d0;
+    transform: translateY(-5px);
+}
+
+.albums img {
+    width: 100%;
+    max-width: 250px;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+}
+
+
+
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th {
+    background-color: #a00016;
+    color: white;
+    padding: 15px;
+}
+
+td {
+    padding: 12px;
+    text-align: center;
+    border-bottom: 1px solid #e5baba;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #faeaea;
+}
+
+tbody tr:hover {
+    background-color: #f5d0d0;
+}
+
+
+
+
+.galerie {
+    display: flex;
+    justify-content: center;
+    flex-wrap: nowrap;
+    gap: 20px;
+}
+
+.galerie img {
+    width: 28%;
+    height: 250px;
+    object-fit: cover;
+    margin: 0;
+}
+
+
+
+
+iframe {
+    display: block;
+    max-width: 100%;
+    margin: 25px auto;
+    border: none;
+    border-radius: 15px;
+}
+
+
+
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    max-width: 500px;
+    margin: 25px auto;
+}
+
+input, select, textarea {
+    padding: 12px;
+    border: 2px solid #d9aaaa;
+    border-radius: 10px;
+    font-family: 'Poppins', sans-serif;
+}
+
+input:focus, select:focus, textarea:focus {
+    outline: none;
+    border-color: #c1121f;
+}
+
+textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+button {
+    background-color: #c1121f;
+    color: white;
+    border: none;
+    padding: 13px;
+    border-radius: 20px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #650000;
+    transform: scale(1.04);
+}
+
+
+
+
+a {
+    transition: 0.3s;
+}
+
+section a {
+    color: #a00016;
+}
+
+section a:hover {
+    color: #e63946;
+}
+
+
+
+
+footer {
+    background-color: #390000;
+    color: white;
+    text-align: center;
+    padding: 30px;
+    margin-top: 40px;
+}
+
+footer a {
+    color: #ff7777;
+}
+
+.reseaux {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+}
+
+.reseaux ion-icon {
+    font-size: 30px;
+    color: white;
+}
+
+.reseaux ion-icon:hover {
+    color: #ff7777;
+}
